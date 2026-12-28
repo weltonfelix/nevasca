@@ -2,6 +2,9 @@
 
 Neve caindo no seu Mac, acumulando em cima das janelas e no Dock. App de barra de menus (sem ícone no Dock), em Swift + SpriteKit.
 
+> [!NOTE]
+> Este projeto é vibecoded: o código foi escrito em sua maior parte por IA. Pode ter arestas; use por sua conta e risco.
+
 ## Rodar
 
 Requer macOS 13+ e Xcode (ou as Command Line Tools).

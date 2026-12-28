@@ -4,6 +4,9 @@ Snow falling on your Mac, piling up on top of your windows and the Dock. A menu 
 
 [Leia em português](README.pt-BR.md)
 
+> [!NOTE]
+> This project is vibecoded: the code was written mostly by AI. Expect rough edges and use it at your own risk.
+
 ## Running
 
 Requires macOS 13 or later and Xcode (or the Command Line Tools).
