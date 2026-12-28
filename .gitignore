@@ -1,0 +1,18 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+
+# Xcode, signing
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.app
+*.dSYM/
+*.p12
+*.p8
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
